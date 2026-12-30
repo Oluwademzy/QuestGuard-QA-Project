@@ -63,18 +63,37 @@ API testing and continuous integration.
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 20 |
-| Passed | 0 |
+| Executed | 5 |
+| Passed | 5 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Executed | 20 |
+| Not Executed | 15 |
+| Execution Progress | 25% |
+| Pass Rate | 100% |
 
-### Testing Documentation
+### Test Execution Progress
 
-- Test Plan
-- Test Cases
-- Test Execution Record
-- Risk Assessment
-- Screenshot Evidence
+| Test Category | Planned | Executed | Status |
+|---|---:|---:|---|
+| Happy Path | 5 | 5 | Completed |
+| Edge Cases | 7 | 0 | Pending |
+| Negative Testing | 5 | 0 | Pending |
+| Accessibility | 3 | 0 | Pending |
+
+### Test Deliverables
+
+- [Test Plan and Execution Report](./QuestGuard-SauceDemo.xlsx)
+- [Happy Path Screenshot Evidence](./Evidence/Happy-Path)
+
+### Current Findings
+
+All five happy path test cases passed successfully.
+No functional defects were identified during this phase.
+
+Further testing will cover edge cases, input validation,
+cart state management and accessibility.
+
+
 
 ## Project Roadmap
 
