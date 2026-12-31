@@ -61,38 +61,63 @@ API testing and continuous integration.
 ### Test Execution Summary
 
 | Metric | Count |
-|---|---:|
+|---|---|
 | Total Test Cases | 20 |
-| Executed | 5 |
-| Passed | 5 |
-| Failed | 0 |
+| Executed | 12 |
+| Passed | 11 |
+| Failed | 1 |
 | Blocked | 0 |
-| Not Executed | 15 |
-| Execution Progress | 25% |
-| Pass Rate | 100% |
+| Not Executed | 8 |
+| Execution Progress | 60% |
+| Pass Rate | 91.7% |
+| Defects Identified | 3 |
 
 ### Test Execution Progress
 
-| Test Category | Planned | Executed | Status |
-|---|---:|---:|---|
-| Happy Path | 5 | 5 | Completed |
-| Edge Cases | 7 | 0 | Pending |
-| Negative Testing | 5 | 0 | Pending |
-| Accessibility | 3 | 0 | Pending |
+| Test Category | Planned | Executed | Passed | Failed | Status |
+|---|---|---|---|---|---|
+| Happy Path | 5 | 5 | 5 | 0 | Completed |
+| Edge Cases | 7 | 7 | 6 | 1 | Completed |
+| Negative Testing | 5 | 0 | 0 | 0 | Pending |
+| Accessibility | 3 | 0 | 0 | 0 | Pending |
+
+### Defects Identified
+
+| Bug ID | Description | Severity | Priority | Status |
+|---|---|---|---|---|
+| [BUG-001](https://github.com/Oluwademzy/QuestGuard-QA-Project/issues/1) | Checkout succeeds with an empty cart | Medium | High | Open |
+| [BUG-002](https://github.com/Oluwademzy/QuestGuard-QA-Project/issues/2) | Incorrect product images displayed | Medium | High | Open |
+| [BUG-003](https://github.com/Oluwademzy/QuestGuard-QA-Project/issues/3) | Last name overwrites first name during checkout | High | High | Open |
 
 ### Test Deliverables
 
-- [Test Plan and Execution Report](./QuestGuard-SauceDemo.xlsx)
-- [Happy Path Screenshot Evidence](./Evidence/Happy-Path)
+- [Test Plan, Test Cases and Execution Report](./QuestGuard-SauceDemo.xlsx)
+- [Happy Path Evidence](./Evidence/Happy-Path)
+- [Edge Case Evidence](./Evidence/Edge-Cases)
+- [Exploratory Testing Evidence](./Evidence/Exploratory-Testing)
+- [Checkout Defect Evidence](./Evidence/BUG-003)
 
 ### Current Findings
 
 All five happy path test cases passed successfully.
-No functional defects were identified during this phase.
 
-Further testing will cover edge cases, input validation,
-cart state management and accessibility.
+Six out of seven edge case test cases passed. TC-012 failed
+because entering a last name overwrites the first name,
+preventing the affected user from completing checkout.
 
+Two additional defects were identified during exploratory
+testing, involving empty cart checkout and incorrect
+product images.
+
+All three defects have been documented in GitHub Issues
+with supporting evidence.
+
+### Next Steps
+
+- Execute negative test cases.
+- Conduct accessibility checks.
+- Review outstanding risks.
+- Perform regression testing when fixes become available.
 
 
 ## Project Roadmap
