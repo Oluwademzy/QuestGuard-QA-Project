@@ -156,6 +156,14 @@ Four defects were reported through planned and exploratory testing. The findings
 - Requests
 - GitHub Actions
 
+## Internship
+
+This project was built during the remote [QA internship](https://www.skill-me-intern.in/internships/software-testing-qa?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe QA internship](https://img.shields.io/static/v1?label=SkillMe&message=QA%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=5187)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=5187
+
 ## Author
 
 **Abdulhafeez Abdullateef**
@@ -163,3 +171,5 @@ Four defects were reported through planned and exploratory testing. The findings
 QA Engineer | Manual Testing | Learning Test Automation
 
 [GitHub Profile](https://github.com/Oluwademzy)
+
+
